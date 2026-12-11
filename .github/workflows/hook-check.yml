@@ -2,7 +2,7 @@ name: hook-check
 on: [pull_request, pull_request_target, workflow_dispatch]
 jobs:
   check:
-    runs-on: bead-staging-hook
+    runs-on: bead-small
     steps:
       - uses: kodeine/bead-ci-public-test/.github/actions/pre-probe@main
       - run: echo "main step ran ($GITHUB_EVENT_NAME)" | tee /tmp/main-ran
