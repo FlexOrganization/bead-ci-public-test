@@ -1,0 +1,6 @@
+name: pre-probe
+description: Writes a marker in its pre step (bead CI check).
+runs:
+  using: node20
+  pre: pre.js
+  main: main.js
